@@ -16,7 +16,7 @@ struct ContentView: View {
                         .font(.headline)
                         .fontWeight(.bold)
                         .padding()
-                    
+                    // serach quotes
               
                     TextField("Search Quotes",  text: $search)
                         .textFieldStyle(.roundedBorder)
@@ -28,7 +28,7 @@ struct ContentView: View {
                         .textFieldStyle(.roundedBorder)
                         .padding()
                        
-                   
+                   // add button 
                     Button(action:  {
                         viewModel.addQuote(quote: newQuote)
                         newQuote = ""
@@ -43,7 +43,7 @@ struct ContentView: View {
                         
                     }.padding()
                     
-                   
+                   //quotes list
                             
                     List{
                         ForEach($viewModel.quotes.filter{
